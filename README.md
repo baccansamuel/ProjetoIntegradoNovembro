@@ -1,2 +1,3 @@
 # ProjetoIntegradoNovembro
-Nome dos participantes: SAMUEL BACCAN NORONHA RA: 26001709
+Nome dos participantes: SAMUEL BACCAN NORONHA
+RA: 26001709
